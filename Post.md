@@ -193,4 +193,4 @@ The main lesson I learned is that AI can be a useful code-review assistant, but 
 
 **GitHub Repository:** https://github.com/hessa-tu3/holbertonschool-printf
 
-**Published Article:** To be added after publication on Medium.
+**Published Article:** https://medium.com/@hessa.alturiqi/beyond-the-code-how-ai-review-helped-me-improve-my-printf-implementation-aca897f92546
